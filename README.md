@@ -12,7 +12,7 @@ You are the food inside him. Fix 8 rooms of his body in 6 minutes, before the ce
 |---|---|
 | 4 to 5 | 1: Rotten Chicken |
 | 6 to 7 | 2: plus Bad Egg |
-| 8 to 10 | 3: plus Old Onion |
+| 8 to 16 | 3: plus Old Onion |
 
 - **Good food wins** by fixing all 8 rooms or voting out every rotten food.
 - **Rotten food wins** if time runs out or only one good food is left.
@@ -24,7 +24,7 @@ On phones, play sideways: joystick on the left, buttons on the right. Controls: 
 
 ## Race (second mode)
 
-First food out wins. 1 to 4 players on one laptop, or up to 10 in a room.
+First food out wins. 1 to 4 players on one laptop, or up to 16 in a room.
 
 "Real burp" in Race uses the microphone to measure loudness. The sound is never recorded or sent.
 

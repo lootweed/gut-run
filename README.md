@@ -6,7 +6,7 @@ A multiplayer 3D party game inside a groom who ate bad biryani on his wedding da
 
 ## Save the Groom (main mode)
 
-You are the food inside him. Fix his 5 organs in 5 minutes, before the ceremony. But some of you are rotten.
+You are the food inside him. Fix 8 rooms of his body in 6 minutes, before the ceremony. But some of you are rotten.
 
 | Players | Rotten |
 |---|---|
@@ -14,11 +14,13 @@ You are the food inside him. Fix his 5 organs in 5 minutes, before the ceremony.
 | 6 to 7 | 2: plus Bad Egg |
 | 8 to 10 | 3: plus Old Onion |
 
-- **Good food wins** by fixing all 5 organs or voting out every rotten food.
+- **Good food wins** by fixing all 8 rooms or voting out every rotten food.
 - **Rotten food wins** if time runs out or only one good food is left.
 - Friends join with a 4-letter room code. Bots fill the empty places.
 
-Controls: move, **Action** (E), **Push** (R), and **Power** (Q) for special roles.
+The map: Mouth, Food pipe, Stomach, Liver, Heart, Small intestine, Colon and Back door, joined by 13 corridors. Each room has its own job.
+
+On phones, play sideways: joystick on the left, buttons on the right. Controls: move, **Action** (E), **Push** (R), and **Power** (Q) for special roles.
 
 ## Race (second mode)
 

@@ -20,7 +20,7 @@ You are the food inside him. Fix 8 rooms of his body in 6 minutes, before the ce
 
 The map: Mouth, Food pipe, Stomach, Liver, Heart, Small intestine, Colon and Back door, joined by 13 corridors. Each room has its own job.
 
-On phones, play sideways: joystick on the left, buttons on the right. Controls: move, **Action** (E), **Push** (R), and **Power** (Q) for special roles.
+On phones, play sideways: joystick on the left, buttons on the right. Controls: move, **Action** (E), **Shove** (R), and **Power** (Q) for special roles.
 
 ## Race (second mode)
 

@@ -1,17 +1,31 @@
 # Gut Run
 
-A multiplayer 3D race where everyone is food, inside a giant who just swallowed them. First one out wins. It runs in the browser on Windows, Mac, Android and iPhone.
+A multiplayer 3D party game inside a groom who ate bad biryani on his wedding day. It runs in the browser on Windows, Mac, Android and iPhone.
 
 **Play:** https://lootweed.github.io/gut-run/
 
-- **One laptop:** 1 to 4 players in split screen on one keyboard
-- **Rooms:** up to 10 players, joined with a 4-letter code. The host's screen must stay open.
-- **Impostor mode:** one food is secretly poison. Vote it into the acid before time runs out. Needs one screen per player, so use a room or play against bots.
+## Save the Groom (main mode)
 
-Five rounds make a match. Lose all your lives and you become a gut bacterium who controls burps, hiccups and worse.
+You are the food inside him. Fix his 5 organs in 5 minutes, before the ceremony. But some of you are rotten.
 
-"Real burp" uses the microphone to measure loudness. The sound is never recorded or sent.
+| Players | Rotten |
+|---|---|
+| 4 to 5 | 1: Rotten Chicken |
+| 6 to 7 | 2: plus Bad Egg |
+| 8 to 10 | 3: plus Old Onion |
 
-Everything is in `index.html`. Music is in `audio/`.
+- **Good food wins** by fixing all 5 organs or voting out every rotten food.
+- **Rotten food wins** if time runs out or only one good food is left.
+- Friends join with a 4-letter room code. Bots fill the empty places.
+
+Controls: move, **Action** (E), **Push** (R), and **Power** (Q) for special roles.
+
+## Race (second mode)
+
+First food out wins. 1 to 4 players on one laptop, or up to 10 in a room.
+
+"Real burp" in Race uses the microphone to measure loudness. The sound is never recorded or sent.
+
+Everything is in `index.html`. Music is in `audio/` and character images are in `characters/`.
 
 Built with [three.js](https://threejs.org) and [PeerJS](https://peerjs.com).
